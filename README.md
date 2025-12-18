@@ -135,7 +135,7 @@ Once in the app, go to: http://localhost:3000/BackendUI, by either using the but
 
 There are 2 modes, call mode and music mode, the modes can be switched using the buttons provided.
 
-👤 Author
+## Authors
 
 Khaja Mubashiruddin -(khajamub@buffalo.edu)
 
