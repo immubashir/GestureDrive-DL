@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# **Gesture Drive**
+
+Gesture-Based Control System using Deep Learning
+
+GestureDrive is a hand-gesture recognition model which is tied with NextJS to simulate a car-dashboard which shows real-time gestures being recognized and applying the functions based on the gesture / signal shown. There are 4 gestures in total - Thumbs up(like), thumbs down(dislike), palm, fist. An action is mapped to each of the gestures.
+
+## Project Structure
+GestureDrive/
+├── app/                    # Next.js App Router pages
+├── context/                # React context providers
+├── public/                 # Static assets
+├── gesture-backend/        # Python backend (ML + CV)
+│   ├── main.py             # Backend entry point
+│   ├── requirements.txt    # Python dependencies
+│   └── ...                 # Gesture logic / models
+├── .gitignore
+├── README.md
+├── package.json
+├── next.config.ts
+└── tsconfig.json
+
+## Prerequisites
+
+### General
+
+Git
+
+Webcam (required for gesture detection)
+
+Frontend
+
+Node.js (v18 or later recommended)
+
+npm (comes with Node.js)
+
+Backend
+
+Python 3.9 – 3.11
+
+pip
 
 ## Getting Started
+1️⃣ Clone the Repository
+git clone https://github.com/immubashir/GestureDrive-Clean.git
+cd GestureDrive-Clean
 
-First, run the development server:
+🖥️ Frontend Setup (Next.js)
+Install dependencies: **npm install**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Run the frontend: **npm run dev**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Frontend will be available at: http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Backend Setup (Python / ML)
+Navigate to backend: cd gesture-backend
 
-## Learn More
+Create a virtual environment: python -m venv venv
 
-To learn more about Next.js, take a look at the following resources:
+Activate the virtual environment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Windows (PowerShell):
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+venv\Scripts\activate
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+macOS / Linux:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+source venv/bin/activate
+
+Install backend dependencies: pip install -r requirements.txt
+
+Run the backend: python main.py
+
+
+The backend will start processing webcam input and listening for requests.
+
+Running Frontend + Backend Together
+
+You will typically run both servers simultaneously:
+
+Frontend: npm run dev (port 3000)
+
+Backend: python main.py
+
+Once the Virtual Environment is activated, run this command: uvicorn main:app --reload --port 8000 (in the gesture-backend folder)
+
+This is to run the backend server
+
+Backend will start at: http://localhost:8000
+
+## Important Notes
+Virtual Environments
+
+venv/ is not committed (by design)
+
+
+🧪 Troubleshooting
+
+Camera not detected: Ensure no other app is using the webcam
+
+Check OpenCV permissions
+
+Module not found (Python): pip install -r requirements.txt
+
+
+Port conflicts: Stop other services using the same port
+
+Update ports in config if needed
+
+🛠️ Tech Stack
+Frontend
+
+Next.js (App Router)
+
+TypeScript
+
+React
+
+Tailwind CSS
+
+Backend
+
+Python
+
+OpenCV
+
+PyTorch
+
+NumPy
+
+Once in the app, go to: http://localhost:3000/BackendUI, by either using the buttons on screen, or by directly using the url. This will take you to a screen where your webcam will be shown, along side the gestures you perform to identify and perform the mapped action.
+
+## Modes
+
+There are 2 modes, call mode and music mode, the modes can be switched using the buttons provided.
+
+👤 Author
+
+Khaja Mubashiruddin - 50628666
+Lucy Bychkov -
+Anish Devnoor -
