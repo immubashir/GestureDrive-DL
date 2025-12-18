@@ -137,6 +137,8 @@ There are 2 modes, call mode and music mode, the modes can be switched using the
 
 👤 Author
 
-Khaja Mubashiruddin - 50628666
+Khaja Mubashiruddin -(khajamub@buffalo.edu)
+
 Lucy Bychkov -
+
 Anish Devnoor -
