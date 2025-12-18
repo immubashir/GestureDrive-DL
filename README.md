@@ -139,6 +139,6 @@ There are 2 modes, call mode and music mode, the modes can be switched using the
 
 Khaja Mubashiruddin -(khajamub@buffalo.edu)
 
-Lucy Bychkov -
+Lucy Bychkov - (lucybych@buffalo.edu)
 
 Anish Devnoor -
